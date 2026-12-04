@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MEDIA LAB - ASAS PTGM</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- HEADER -->
+    <header>
+        <div class="logo">MEDIA<span>LAB.</span></div>
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#media">Media</a>
+            <a href="#about">About</a>
+        </nav>
+    </header>
+
+    <!-- HERO -->
+    <section class="hero" id="home">
+        <div class="hero-content">
+            <h1>WELCOME TO <span>MEDIA LAB</span></h1>
+            <p>Jelajahi keindahan alam melalui koleksi gambar, video, dan musik pilihan dalam satu platform interaktif.</p>
+            <a href="#media" class="btn">Explore Media</a>
+        </div>
+    </section>
+
+    <!-- MEDIA COLLECTION -->
+    <section class="gallery" id="media">
+        <div class="section-title">
+            <h2>MY MEDIA COLLECTION</h2>
+            <p>Temukan berbagai koleksi media digital berkualitas tinggi</p>
+        </div>
+
+        <!-- FILTER BUTTONS -->
+        <div class="filter-buttons">
+            <button class="active" onclick="filterMedia('all', this)">All</button>
+            <button onclick="filterMedia('image', this)">Image</button>
+            <button onclick="filterMedia('video', this)">Video</button>
+            <button onclick="filterMedia('audio', this)">Audio</button>
+        </div>
+
+        <!-- MEDIA CONTAINER -->
+        <div class="media-container" id="mediaContainer"></div>
+    </section>
+
+    <!-- ABOUT -->
+    <section class="about" id="about">
+        <div class="about-card">
+            <h2>ABOUT MEDIA LAB</h2>
+            <p>MEDIA LAB merupakan sebuah platform web modern yang dirancang untuk menampilkan berbagai jenis media digital seperti gambar pemandangan, video petualangan, dan audio relaksasi secara terpadu dan responsif.</p>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+        <p>&copy; 2026 MEDIA LAB | ASAS PTGM. All Rights Reserved.</p>
+    </footer>
+
+    <!-- SCRIPTS -->
+    <script src="media.config.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
